@@ -1,0 +1,6 @@
+{
+  "sector_translates": [0, 1, 3, 0, 1, 3],
+  "sector_linear_terms": [0, 0, 0, 0, 0, 0],
+  "sector_constants": [0, 0, 0, 1, 1, 1],
+  "shoulder_component_masks": [0, 0, 0, 0, 0, 0]
+}
